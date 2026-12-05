@@ -10,7 +10,8 @@ load_dotenv(BASE_DIR / ".env")
 SECRET_KEY = os.environ.get("SECRET_KEY", "dev-inseguro-troque-em-producao")
 DEBUG = os.environ.get("DEBUG", "False").lower() == "true"
 
-
+ALLOWED_HOSTS = [h.strip() for h in os.environ.get(
+    "ALLOWED_HOSTS", "localhost,127.0.0.1,.vercel.app").split(",") if h.strip()]
 CSRF_TRUSTED_ORIGINS = [o.strip() for o in os.environ.get(
     "CSRF_TRUSTED_ORIGINS", "https://*.vercel.app").split(",") if o.strip()]
 
@@ -49,21 +50,23 @@ TEMPLATES = [{
 
 WSGI_APPLICATION = "config.wsgi.application"
 
-ALLOWED_HOSTS = [
-    ".vercel.app",
-    "localhost",
-    "127.0.0.1",
-]
-
-_db_url = os.environ.get("DATABASE_URL")
+# Supabase (Postgres) via DATABASE_URL (use o Transaction pooler, porta 6543).
+# Sem DATABASE_URL: SQLite local apenas com DEBUG=True.
+_db_url = os.environ.get("DATABASE_URL", "").strip().strip('"').strip("'")
 if _db_url:
-    DATABASES = {"default": dj_database_url.parse(_db_url, conn_max_age=0, ssl_require=True)}
-    DATABASES["default"]["DISABLE_SERVER_SIDE_CURSORS"] = True
+    _cfg = dj_database_url.parse(_db_url, conn_max_age=0, ssl_require=True)
+    if not _cfg.get("NAME") or not _cfg.get("HOST"):
+        from django.core.exceptions import ImproperlyConfigured
+        raise ImproperlyConfigured(
+            "DATABASE_URL invalida: faltam host ou nome do banco. "
+            "Confira o formato, simbolos na senha e se termina com /postgres.")
+    _cfg["DISABLE_SERVER_SIDE_CURSORS"] = True  # necessario no pooler (pgbouncer)
+    DATABASES = {"default": _cfg}
 elif DEBUG:
     DATABASES = {"default": {"ENGINE": "django.db.backends.sqlite3", "NAME": BASE_DIR / "db.sqlite3"}}
 else:
     from django.core.exceptions import ImproperlyConfigured
-    raise ImproperlyConfigured("Defina a variável DATABASE_URL (Supabase).")
+    raise ImproperlyConfigured("Defina a variavel DATABASE_URL (Supabase).")
 
 # Sessao em cookie assinado: nao consulta o banco a cada requisicao (bom p/ serverless)
 SESSION_ENGINE = "django.contrib.sessions.backends.signed_cookies"

@@ -1,9 +1,9 @@
 {% extends "tickets/base.html" %}
-{% block title %}Pedido {{ order.code }} – Parque Rodopio{% endblock %}
+{% block title %}Pedido {{ order.code }} – Zoo Mata Viva{% endblock %}
 {% block content %}
 <section class="page narrow">
   <h1>Pedido confirmado</h1>
-  <p>Apresente este código na entrada do parque em <strong>{{ order.visit_date|date:"d/m/Y" }}</strong>.</p>
+  <p>Apresente este código na entrada do zoológico em <strong>{{ order.visit_date|date:"d/m/Y" }}</strong>.</p>
   <p class="code">{{ order.code }}</p>
   <ul class="summary">
     {% for i in order.items.all %}<li><span>{{ i.quantity }}× {{ i.attraction.name }}</span><span>R$ {{ i.subtotal|floatformat:2 }}</span></li>{% endfor %}

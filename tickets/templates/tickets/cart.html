@@ -1,5 +1,5 @@
 {% extends "tickets/base.html" %}
-{% block title %}Carrinho – Parque Rodopio{% endblock %}
+{% block title %}Carrinho – Zoo Mata Viva{% endblock %}
 {% block content %}
 <section class="page">
   <h1>Seu carrinho</h1>
@@ -21,12 +21,12 @@
   </ul>
   <p class="total">Total <strong>R$ {{ total|floatformat:2 }}</strong></p>
   <div class="actions">
-    <a class="btn ghost" href="{% url 'home' %}">Escolher mais atrações</a>
+    <a class="btn ghost" href="{% url 'home' %}">Escolher mais habitats</a>
     <a class="btn" href="{% url 'checkout' %}">Finalizar compra</a>
   </div>
   {% else %}
   <p>Nenhum ingresso por aqui ainda.</p>
-  <a class="btn" href="{% url 'home' %}">Ver atrações</a>
+  <a class="btn" href="{% url 'home' %}">Ver habitats</a>
   {% endif %}
 </section>
 {% endblock %}

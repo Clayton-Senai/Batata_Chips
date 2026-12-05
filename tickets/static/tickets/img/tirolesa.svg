@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2bb673"/><stop offset="1" stop-color="#d4fc79"/></linearGradient></defs>
-<rect width="800" height="600" fill="url(#g)"/>
-<circle cx="680" cy="110" r="46" fill="#ffc93c" opacity=".9"/>
-<rect x="40" y="335" width="16" height="165" fill="#5d3a1a"/><circle cx="48" cy="335" r="48" fill="#2e9e5b"/><rect x="130" y="360" width="16" height="140" fill="#5d3a1a"/><circle cx="138" cy="360" r="48" fill="#2e9e5b"/><rect x="640" y="300" width="16" height="200" fill="#5d3a1a"/><circle cx="648" cy="300" r="48" fill="#2e9e5b"/><rect x="730" y="320" width="16" height="180" fill="#5d3a1a"/><circle cx="738" cy="320" r="48" fill="#2e9e5b"/><line x1="70" y1="150" x2="760" y2="330" stroke="#2b1b4a" stroke-width="5"/><circle cx="70" cy="150" r="9" fill="#ffc93c"/><circle cx="760" cy="330" r="9" fill="#ffc93c"/><line x1="420" y1="263" x2="420" y2="300" stroke="#2b1b4a" stroke-width="5"/><circle cx="420" cy="262" r="10" fill="#ffc93c"/><circle cx="420" cy="318" r="16" fill="#fff8ec"/><rect x="404" y="334" width="32" height="46" rx="12" fill="#ff5d5d"/><line x1="410" y1="380" x2="404" y2="420" stroke="#2b1b4a" stroke-width="7"/><line x1="430" y1="380" x2="440" y2="418" stroke="#2b1b4a" stroke-width="7"/>
-<rect y="500" width="800" height="100" fill="#2b1b4a"/>
-<rect y="500" width="800" height="10" fill="#ffc93c"/>
-</svg>

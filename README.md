@@ -1,6 +1,6 @@
-# Parque Rodopio – ingressos online
+# Zoo Mata Viva – ingressos online
 
-Site em **Django** para vender ingressos de 10 atrações. Ao clicar numa atração abre a foto, os detalhes e o botão de compra.
+Site em **Django** para vender ingressos de 10 atrações. Ao clicar num habitat abre a foto, os detalhes e o botão de compra.
 Banco de dados: **Supabase (Postgres)**. Hospedagem: **Vercel**. Versionamento: **Git/GitHub**.
 
 ## 1. Rodar localmente
@@ -11,7 +11,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env               # sem DATABASE_URL usa SQLite local
 python manage.py migrate
-python manage.py seed_attractions  # cria as 10 atrações
+python manage.py seed_attractions  # cria os 10 habitats
 python manage.py createsuperuser
 python manage.py runserver
 ```

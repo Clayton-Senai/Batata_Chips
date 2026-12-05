@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffe9b8"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="90" cy="100" r="46" fill="#ffc93c" opacity=".9"/>
+<rect x="681" y="310" width="18" height="200" fill="#6b4423"/><ellipse cx="690" cy="310" rx="95" ry="34" fill="#2e8b57"/><circle cx="400" cy="320" r="170" fill="#b5651d"/><circle cx="400" cy="320" r="140" fill="#c97a2b"/><circle cx="300" cy="215" r="34" fill="#f2b632"/><circle cx="500" cy="215" r="34" fill="#f2b632"/><circle cx="400" cy="335" r="105" fill="#f2b632"/><circle cx="358" cy="310" r="13" fill="#ffffff"/><circle cx="358" cy="310" r="6" fill="#17352a"/><circle cx="442" cy="310" r="13" fill="#ffffff"/><circle cx="442" cy="310" r="6" fill="#17352a"/><ellipse cx="400" cy="385" rx="52" ry="38" fill="#ffe7a8"/><polygon points="380,360 420,360 400,385" fill="#3b2314"/><path d="M400 385 L400 405 M400 405 Q380 425 360 410 M400 405 Q420 425 440 410" stroke="#3b2314" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect y="510" width="800" height="90" fill="#2f6b3f"/><rect y="510" width="800" height="8" fill="#7bd88f"/>
+</svg>

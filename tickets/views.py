@@ -45,7 +45,7 @@ def checkout(request):
     cart = Cart(request.session)
     lines = cart.lines()
     if not lines:
-        messages.info(request, "Seu carrinho está vazio. Escolha uma atração.")
+        messages.info(request, "Seu carrinho está vazio. Escolha um habitat.")
         return redirect("home")
     total = cart.total(lines)
     form = CheckoutForm(request.POST or None)

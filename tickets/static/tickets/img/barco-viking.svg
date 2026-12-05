@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e7c86"/><stop offset="1" stop-color="#a8f0d4"/></linearGradient></defs>
-<rect width="800" height="600" fill="url(#g)"/>
-<circle cx="680" cy="110" r="46" fill="#ffc93c" opacity=".9"/>
-<polyline points="230,500 400,110 570,500" fill="none" stroke="#fff8ec" stroke-width="12" stroke-linejoin="round"/><circle cx="400" cy="110" r="14" fill="#ffc93c"/><g transform="rotate(-42 400 110)"><line x1="400" y1="110" x2="400" y2="400" stroke="#ffc93c" stroke-width="8"/><path d="M320 400 Q400 480 480 400 L460 380 L340 380 Z" fill="#ff5d5d"/><circle cx="370" cy="368" r="12" fill="#fff8ec"/><circle cx="400" cy="368" r="12" fill="#fff8ec"/><circle cx="430" cy="368" r="12" fill="#fff8ec"/></g><path d="M120 440 Q400 330 680 440" stroke="#2b1b4a" stroke-width="3" stroke-dasharray="6 10" fill="none" opacity=".4"/>
-<rect y="500" width="800" height="100" fill="#2b1b4a"/>
-<rect y="500" width="800" height="10" fill="#ffc93c"/>
-</svg>

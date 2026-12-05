@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}Parque Rodopio – Ingressos online{% endblock %}</title>
+  <title>{% block title %}Zoo Mata Viva – Ingressos online{% endblock %}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -11,7 +11,7 @@
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="{% url 'home' %}">Parque Rodopio</a>
+    <a class="brand" href="{% url 'home' %}">Zoo Mata Viva</a>
     <a class="cart-link" href="{% url 'cart' %}">Carrinho
       <span class="badge" {% if not cart_count %}hidden{% endif %}>{{ cart_count }}</span>
     </a>
@@ -26,7 +26,7 @@
   <main>{% block content %}{% endblock %}</main>
 
   <footer class="foot">
-    <p>Parque Rodopio · Ingressos válidos para a data escolhida. Pagamento simulado nesta versão de demonstração.</p>
+    <p>Zoo Mata Viva · Ingressos válidos para a data escolhida. Pagamento simulado nesta versão de demonstração.</p>
   </footer>
   {% block scripts %}{% endblock %}
 </body>

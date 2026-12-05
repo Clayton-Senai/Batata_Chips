@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb8e8"/><stop offset="1" stop-color="#e6f4ff"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="90" cy="100" r="46" fill="#ffc93c" opacity=".9"/>
+<polygon points="0,420 220,330 380,430 800,360 800,520 0,520" fill="#e8f6ff"/><ellipse cx="330" cy="360" rx="85" ry="120" fill="#1d2b3a"/><ellipse cx="330" cy="374" rx="58" ry="95" fill="#fff"/><circle cx="330" cy="250" r="52" fill="#1d2b3a"/><polygon points="316,260 344,260 330,282" fill="#ff9f1c"/><circle cx="310" cy="242" r="8" fill="#fff"/><circle cx="350" cy="242" r="8" fill="#fff"/><ellipse cx="302" cy="482" rx="26" ry="9" fill="#ff9f1c"/><ellipse cx="358" cy="482" rx="26" ry="9" fill="#ff9f1c"/><ellipse cx="540" cy="410" rx="55" ry="78" fill="#1d2b3a"/><ellipse cx="540" cy="419" rx="38" ry="62" fill="#fff"/><circle cx="540" cy="338" r="34" fill="#1d2b3a"/><polygon points="531,345 549,345 540,359" fill="#ff9f1c"/><circle cx="527" cy="333" r="5" fill="#fff"/><circle cx="553" cy="333" r="5" fill="#fff"/><ellipse cx="522" cy="489" rx="17" ry="6" fill="#ff9f1c"/><ellipse cx="558" cy="489" rx="17" ry="6" fill="#ff9f1c"/>
+<rect y="510" width="800" height="90" fill="#2f6b3f"/><rect y="510" width="800" height="8" fill="#7bd88f"/>
+</svg>

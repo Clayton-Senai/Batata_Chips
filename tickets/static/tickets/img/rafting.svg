@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd1ff"/><stop offset="1" stop-color="#e0f7ff"/></linearGradient></defs>
-<rect width="800" height="600" fill="url(#g)"/>
-<circle cx="680" cy="110" r="46" fill="#ffc93c" opacity=".9"/>
-<path d="M0 330 Q50 290 100 330 Q150 290 200 330 Q250 290 300 330 Q350 290 400 330 Q450 290 500 330 Q550 290 600 330 Q650 290 700 330 Q750 290 800 330 L800 520 L0 520 Z" fill="#1e88e5"/><path d="M0 390 Q50 350 100 390 Q150 350 200 390 Q250 350 300 390 Q350 350 400 390 Q450 350 500 390 Q550 350 600 390 Q650 350 700 390 Q750 350 800 390 L800 520 L0 520 Z" fill="#1565c0"/><path d="M0 450 Q50 410 100 450 Q150 410 200 450 Q250 410 300 450 Q350 410 400 450 Q450 410 500 450 Q550 410 600 450 Q650 410 700 450 Q750 410 800 450 L800 520 L0 520 Z" fill="#0d47a1"/><path d="M270 330 Q400 420 530 330 L500 300 L300 300 Z" fill="#ff5d5d"/><circle cx="340" cy="268" r="18" fill="#ffc93c"/><rect x="326" y="284" width="28" height="22" rx="8" fill="#ffc93c"/><circle cx="400" cy="268" r="18" fill="#3ddc97"/><rect x="386" y="284" width="28" height="22" rx="8" fill="#3ddc97"/><circle cx="460" cy="268" r="18" fill="#fff8ec"/><rect x="446" y="284" width="28" height="22" rx="8" fill="#fff8ec"/><line x1="300" y1="250" x2="250" y2="360" stroke="#2b1b4a" stroke-width="6"/><line x1="500" y1="250" x2="550" y2="360" stroke="#2b1b4a" stroke-width="6"/>
-<rect y="500" width="800" height="100" fill="#2b1b4a"/>
-<rect y="500" width="800" height="10" fill="#ffc93c"/>
-</svg>

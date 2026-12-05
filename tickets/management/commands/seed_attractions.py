@@ -5,16 +5,16 @@ from django.core.management.base import BaseCommand
 from tickets.models import Attraction
 
 DATA = [
-    ("Montanha-Russa Trovão", "montanha-russa", "Curvas fechadas e queda de 30 metros.", "O clássico do parque: sobe devagar, despenca de repente e passa por três loopings. Segure firme e grite à vontade.", "40.00", 120, 3),
-    ("Roda-Gigante Mirante", "roda-gigante", "A vista mais alta da cidade.", "Cabines fechadas, 45 metros de altura e uma volta tranquila para ver o parque inteiro. Ótima ao pôr do sol.", "35.00", None, 12),
-    ("Carrossel Encantado", "carrossel", "Cavalinhos e música para toda a família.", "Cavalinhos coloridos, luzes e música de realejo. Crianças pequenas entram acompanhadas de um adulto.", "20.00", None, 4),
-    ("Barco Viking", "barco-viking", "Balanço gigante de ponta a ponta.", "O barco vai e volta cada vez mais alto até quase ficar de ponta-cabeça. Frio na barriga garantido.", "30.00", 110, 4),
-    ("Torre Queda Livre", "torre-livre", "Sobe 50 metros e despenca.", "Você é içado até o topo, fica alguns segundos olhando o horizonte e então a queda começa.", "38.00", 130, 2),
-    ("Bate-Bate", "bate-bate", "Batidas, risadas e nenhuma pressa.", "Carrinhos elétricos numa pista cercada. Vale tudo, menos sair da pista.", "22.00", 100, 5),
-    ("Trem Fantasma", "trem-fantasma", "Um passeio no escuro cheio de sustos.", "Entre no vagão e atravesse a mansão assombrada. Não recomendado para quem se assusta fácil.", "28.00", 100, 6),
-    ("Rio Bravo (Rafting)", "rafting", "Bote circular em corredeiras.", "Barcos para até 6 pessoas descem um rio com ondas e cachoeiras. Leve roupa para se molhar.", "42.00", 120, 7),
-    ("Cadeiras Voadoras", "cadeiras-voadoras", "Gire no ar presa a uma cadeira.", "Cadeiras presas a correntes voam em círculos enquanto a torre sobe e gira. Dá para ver tudo lá de cima.", "26.00", 110, 3),
-    ("Tirolesa Gavião", "tirolesa", "Voe sobre as copas das árvores.", "200 metros de cabo sobre o lago, com equipamento completo e instrutor na plataforma.", "45.00", 120, 2),
+    ("Safári dos Leões", "leoes", "O rei da savana de pertinho.", "Observe a família de leões do mirante de vidro. A alimentação é às 15h, quando eles ficam mais ativos.", "25.00", None, 30),
+    ("Mirante das Girafas", "girafas", "Dê folhas na mão para as girafas.", "Suba na plataforma e ofereça folhas às girafas, que chegam bem perto. Cestinha de folhas incluída.", "28.00", None, 25),
+    ("Terra dos Elefantes", "elefantes", "O maior animal terrestre em ação.", "Acompanhe o banho dos elefantes e conheça a rotina de cuidados deles com os tratadores.", "30.00", None, 30),
+    ("Pinguins do Gelo", "pinguins", "Um pedacinho da Antártida.", "Ambiente refrigerado com piscina de vidro: dá para ver os pinguins nadando por baixo. Leve um casaco leve.", "22.00", None, 20),
+    ("Ilha dos Macacos", "macacos", "Acrobacias e muita bagunça.", "Trilha suspensa sobre a ilha onde saguis e macacos-prego brincam soltos. Guarde bem óculos e bonés.", "20.00", None, 25),
+    ("Trilha dos Tigres", "tigres", "Listras de pertinho, em segurança.", "Passarela com túnel de vidro por onde os tigres passam sobre a sua cabeça.", "26.00", None, 25),
+    ("Lago dos Hipopótamos", "hipopotamos", "Gigantes que vivem na água.", "Janela subaquática para ver os hipopótamos mergulhando e caminhando no fundo do lago.", "24.00", None, 20),
+    ("Casa dos Répteis", "reptilario", "Cobras, jacarés e camaleões.", "Terrários com espécies brasileiras e de outros continentes. Conversa com o biólogo às 11h e às 16h.", "18.00", None, 25),
+    ("Aviário Tropical", "aviario", "Entre tucanos e araras.", "Passeio dentro de um grande viveiro de aves soltas. Fale baixo para os tucanos se aproximarem.", "20.00", None, 30),
+    ("Planície das Zebras", "zebras", "Listras para todo lado.", "Mirante na pradaria com zebras, antílopes e avestruzes dividindo o mesmo espaço.", "22.00", None, 20),
 ]
 
 

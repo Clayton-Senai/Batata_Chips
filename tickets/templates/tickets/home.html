@@ -2,17 +2,17 @@
 {% load static %}
 {% block content %}
 <section class="hero">
-  <h1>Dez atrações. Um ingresso para cada uma.</h1>
-  <p>Toque numa atração para ver a foto, as regras de altura e comprar o seu ingresso.</p>
+  <h1>Dez habitats. Um ingresso para cada.</h1>
+  <p>Toque num habitat para ver a foto, o tempo de visita e comprar o seu ingresso.</p>
 </section>
 
-<section class="grid" aria-label="Atrações">
+<section class="grid" aria-label="Habitats">
   {% for a in attractions %}
   <button type="button" class="ticket" data-open
           data-id="{{ a.id }}" data-name="{{ a.name }}" data-tagline="{{ a.tagline }}"
           data-desc="{{ a.description }}" data-price="{{ a.price|floatformat:2 }}"
           data-photo="{{ a.photo }}"
-          data-height="{% if a.min_height_cm %}{{ a.min_height_cm }} cm{% else %}Livre{% endif %}"
+          data-height="{% if a.min_height_cm %}A partir de {{ a.min_height_cm }} cm{% else %}Todas as idades{% endif %}"
           data-duration="{{ a.duration_min }} min">
     <img src="{{ a.photo }}" alt="{{ a.name }}" loading="lazy">
     <span class="stub">
@@ -21,7 +21,7 @@
     </span>
   </button>
   {% empty %}
-  <p>Nenhuma atração cadastrada. Rode <code>python manage.py seed_attractions</code>.</p>
+  <p>Nenhum habitat cadastrado. Rode <code>python manage.py seed_attractions</code>.</p>
   {% endfor %}
 </section>
 
@@ -33,8 +33,8 @@
     <p class="tag" id="d-tagline"></p>
     <p id="d-desc"></p>
     <dl class="facts">
-      <div><dt>Altura mínima</dt><dd id="d-height"></dd></div>
-      <div><dt>Duração</dt><dd id="d-duration"></dd></div>
+      <div><dt>Indicado para</dt><dd id="d-height"></dd></div>
+      <div><dt>Tempo de visita</dt><dd id="d-duration"></dd></div>
       <div><dt>Ingresso</dt><dd>R$ <span id="d-price"></span></dd></div>
     </dl>
     <form id="d-form" method="post" class="buy">
