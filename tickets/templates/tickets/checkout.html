@@ -1,0 +1,22 @@
+{% extends "tickets/base.html" %}
+{% block title %}Finalizar compra – Parque Rodopio{% endblock %}
+{% block content %}
+<section class="page narrow">
+  <h1>Finalizar compra</h1>
+  <ul class="summary">
+    {% for l in lines %}<li><span>{{ l.quantity }}× {{ l.attraction.name }}</span><span>R$ {{ l.subtotal|floatformat:2 }}</span></li>{% endfor %}
+  </ul>
+  <p class="total">Total <strong>R$ {{ total|floatformat:2 }}</strong></p>
+
+  <form method="post" class="form">
+    {% csrf_token %}
+    {% for f in form %}
+    <label>{{ f.label }}{{ f }}
+      {% for e in f.errors %}<span class="err">{{ e }}</span>{% endfor %}
+    </label>
+    {% endfor %}
+    <p class="hint">O pagamento é simulado: ao confirmar, o pedido é salvo e o código do ingresso aparece na tela.</p>
+    <button class="btn" type="submit">Confirmar pedido</button>
+  </form>
+</section>
+{% endblock %}

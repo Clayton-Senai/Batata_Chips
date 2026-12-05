@@ -1,0 +1,32 @@
+{% extends "tickets/base.html" %}
+{% block title %}Carrinho – Parque Rodopio{% endblock %}
+{% block content %}
+<section class="page">
+  <h1>Seu carrinho</h1>
+  {% if lines %}
+  <ul class="lines">
+    {% for l in lines %}
+    <li>
+      <img src="{{ l.attraction.photo }}" alt="">
+      <div class="info"><strong>{{ l.attraction.name }}</strong>
+        <span>R$ {{ l.attraction.price|floatformat:2 }} cada</span></div>
+      <form method="post" action="{% url 'cart_update' l.attraction.pk %}" class="qty">
+        {% csrf_token %}
+        <input type="number" name="quantity" min="0" max="10" value="{{ l.quantity }}" aria-label="Quantidade">
+        <button class="btn small" type="submit">Atualizar</button>
+      </form>
+      <span class="sub">R$ {{ l.subtotal|floatformat:2 }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="total">Total <strong>R$ {{ total|floatformat:2 }}</strong></p>
+  <div class="actions">
+    <a class="btn ghost" href="{% url 'home' %}">Escolher mais atrações</a>
+    <a class="btn" href="{% url 'checkout' %}">Finalizar compra</a>
+  </div>
+  {% else %}
+  <p>Nenhum ingresso por aqui ainda.</p>
+  <a class="btn" href="{% url 'home' %}">Ver atrações</a>
+  {% endif %}
+</section>
+{% endblock %}
