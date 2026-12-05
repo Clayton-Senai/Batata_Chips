@@ -4,6 +4,6 @@ __pycache__/
 .venv/
 venv/
 db.sqlite3
-staticfiles_build/
+staticfiles/
 .vercel/
 .DS_Store

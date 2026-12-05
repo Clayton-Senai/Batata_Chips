@@ -48,7 +48,7 @@ git push -u origin main
    - `DATABASE_URL` (a do Supabase)
    - `ALLOWED_HOSTS` = `.vercel.app` (e seu domínio próprio, se houver)
    - `CSRF_TRUSTED_ORIGINS` = `https://*.vercel.app` (e `https://seudominio.com.br`)
-3. Clique em **Deploy**. O `vercel.json` e o `build_files.sh` já cuidam do resto (inclusive `collectstatic`).
+3. Clique em **Deploy**. A Vercel detecta o Django pelo `manage.py` e roda o `collectstatic` sozinha (não use `vercel.json` com `builds`).
 
 ## Estrutura
 
@@ -57,7 +57,7 @@ config/            settings, urls, wsgi (expõe `app` para a Vercel)
 tickets/           models, views, carrinho, templates, static
   management/commands/seed_attractions.py
 scripts/gerar_imagens.py   gera as 10 ilustrações SVG
-vercel.json  build_files.sh  requirements.txt  .env.example
+requirements.txt  .env.example
 ```
 
 ## Próximos passos sugeridos
