@@ -33,6 +33,7 @@ MIDDLEWARE = [
     "django.contrib.messages.middleware.MessageMiddleware",
 ]
 
+
 ROOT_URLCONF = "config.urls"
 
 TEMPLATES = [{
